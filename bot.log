@@ -1,0 +1,400 @@
+2025-08-01 20:03:25,589 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:03:25,590 - discord.client - INFO - logging in using static token
+2025-08-01 20:03:26,366 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:03:26,381 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:03:26,386 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:03:26,391 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:03:26,394 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:03:26,815 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:03:27,307 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ce95ce6e0be80b3a41eafe1e4f31bde5).
+2025-08-01 20:03:28,615 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:03:28,616 - discord.client - INFO - logging in using static token
+2025-08-01 20:03:29,475 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:03:29,479 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:03:29,480 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:03:29,481 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:03:29,482 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:03:35,356 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:03:35,356 - discord.client - INFO - logging in using static token
+2025-08-01 20:03:36,064 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:03:36,067 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:03:36,068 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:03:36,069 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:03:36,070 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:03:36,211 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/applications/1290646153733341215/commands responded with 429. Retrying in 20.32 seconds.
+2025-08-01 20:04:56,855 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:04:57,377 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 5881218457390424513d31cea59c3c7c).
+2025-08-01 20:05:11,012 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:05:54,805 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:05:54,805 - discord.client - INFO - logging in using static token
+2025-08-01 20:05:55,306 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:05:55,315 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:05:55,316 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:05:55,317 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:05:55,321 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:05:55,581 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:05:56,108 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2c8221745ce55b18b6d2dfb974c01b8a).
+2025-08-01 20:06:09,753 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:06:28,667 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:06:28,667 - discord.client - INFO - logging in using static token
+2025-08-01 20:06:29,208 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:06:29,212 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:06:29,213 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:06:29,215 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:06:29,215 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:06:29,501 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:06:29,793 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: f5a5631aa34c4cb06c458ad5d8310a6c).
+2025-08-01 20:06:43,445 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:07:25,856 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:07:25,857 - discord.client - INFO - logging in using static token
+2025-08-01 20:07:26,357 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:07:26,360 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:07:26,362 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:07:26,364 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:07:26,375 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:07:26,768 - root - INFO - تم مسح الأوامر القديمة ومزامنة 0 أمر جديد
+2025-08-01 20:07:27,062 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: de2f0696d396b3791eb35d257f81ae8f).
+2025-08-01 20:07:40,705 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:07:53,789 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:07:53,790 - discord.client - INFO - logging in using static token
+2025-08-01 20:07:54,415 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:07:54,419 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:07:54,420 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:07:54,421 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:07:54,422 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:08:26,787 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:08:27,394 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 042aa9ff759628d3d73cd68b79582aea).
+2025-08-01 20:08:41,053 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:13:05,710 - discord.ui.view - ERROR - Ignoring exception in view <ApplicationPrivateConfirmView timeout=300 children=2> for item <Button style=<ButtonStyle.success: 3> url=None disabled=False label='✅ تأكيد التقديم' emoji=None row=None sku_id=None>
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/ui/view.py", line 435, in _scheduled_task
+    await item.callback(interaction)
+  File "/home/runner/workspace/views/application_views.py", line 85, in confirm_application
+    settings = await self.bot.db.get_guild_settings(interaction.guild.id)
+                                                    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'id'
+2025-08-01 20:13:10,069 - discord.ui.view - ERROR - Ignoring exception in view <ApplicationPrivateConfirmView timeout=300 children=2> for item <Button style=<ButtonStyle.success: 3> url=None disabled=False label='✅ تأكيد التقديم' emoji=None row=None sku_id=None>
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/ui/view.py", line 435, in _scheduled_task
+    await item.callback(interaction)
+  File "/home/runner/workspace/views/application_views.py", line 85, in confirm_application
+    settings = await self.bot.db.get_guild_settings(interaction.guild.id)
+                                                    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'id'
+2025-08-01 20:17:40,892 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:17:40,892 - discord.client - INFO - logging in using static token
+2025-08-01 20:17:41,444 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:17:41,454 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:17:41,455 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:17:41,457 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:17:41,458 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:17:41,696 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:17:42,046 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 5b096d77f91df4c2ea41045fcbd45290).
+2025-08-01 20:17:44,878 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:17:44,879 - discord.client - INFO - logging in using static token
+2025-08-01 20:17:45,386 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:17:45,392 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:17:45,397 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:17:45,399 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:17:45,401 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:18:41,823 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:18:42,197 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 0a9a664717f3c3eaf995f95fded2610e).
+2025-08-01 20:18:55,848 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:19:53,789 - discord.ui.view - ERROR - Ignoring exception in view <ApplicationView timeout=None children=1> for item <Button style=<ButtonStyle.primary: 1> url=None disabled=False label='📝 التقديم للطاقم' emoji=None row=None sku_id=None>
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/ui/view.py", line 435, in _scheduled_task
+    await item.callback(interaction)
+  File "/home/runner/workspace/views/application_views.py", line 34, in apply_button
+    existing_app = await self.bot.db.get_pending_application(interaction.user.id, interaction.guild.id)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Database' object has no attribute 'get_pending_application'
+2025-08-01 20:20:00,073 - discord.ui.view - ERROR - Ignoring exception in view <ApplicationView timeout=None children=1> for item <Button style=<ButtonStyle.primary: 1> url=None disabled=False label='📝 التقديم للطاقم' emoji=None row=None sku_id=None>
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/ui/view.py", line 435, in _scheduled_task
+    await item.callback(interaction)
+  File "/home/runner/workspace/views/application_views.py", line 34, in apply_button
+    existing_app = await self.bot.db.get_pending_application(interaction.user.id, interaction.guild.id)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Database' object has no attribute 'get_pending_application'
+2025-08-01 20:31:29,162 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:31:29,166 - discord.client - INFO - logging in using static token
+2025-08-01 20:31:30,093 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:31:30,108 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:31:30,111 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:31:30,115 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:31:30,125 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:31:30,379 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:31:30,678 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b1fb7cb24acd8059d4eb8ad8ba910596).
+2025-08-01 20:31:44,296 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:38:43,206 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:38:43,206 - discord.client - INFO - logging in using static token
+2025-08-01 20:38:43,714 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:38:43,725 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:38:43,729 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:38:43,731 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:38:43,732 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:38:43,924 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:38:44,223 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 98ca2df893f5d11385f11877027b999a).
+2025-08-01 20:38:57,806 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 20:42:18,229 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 20:42:18,230 - discord.client - INFO - logging in using static token
+2025-08-01 20:42:19,228 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 20:42:19,237 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 20:42:19,237 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 20:42:19,239 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 20:42:19,240 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 20:42:19,547 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 20:42:20,045 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 436712b3be80e696c4a41ebae02f4d52).
+2025-08-01 20:42:33,668 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:14:53,954 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:14:53,956 - discord.client - INFO - logging in using static token
+2025-08-01 21:14:54,412 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:14:54,422 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:14:54,428 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:14:54,431 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:14:54,434 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:14:54,623 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:14:54,818 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 387ad8f5499ce6c1d89811be57c588fb).
+2025-08-01 21:15:08,384 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:22:13,874 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:22:13,874 - discord.client - INFO - logging in using static token
+2025-08-01 21:22:14,412 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:22:14,424 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:22:14,424 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:22:14,426 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:22:14,426 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:22:14,766 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:22:15,091 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 8aa80356be6e6ad9164871d0d7477564).
+2025-08-01 21:22:28,717 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:29:31,114 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:29:31,116 - discord.client - INFO - logging in using static token
+2025-08-01 21:29:33,121 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:29:33,125 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:29:33,128 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:29:33,132 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:29:33,132 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:29:33,447 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:29:33,645 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: eb2286c4e7a080956ff868979397bdda).
+2025-08-01 21:29:47,282 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:30:21,935 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:30:21,936 - discord.client - INFO - logging in using static token
+2025-08-01 21:30:22,655 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:30:22,659 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:30:22,662 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:30:22,664 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:30:22,665 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:30:22,902 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:30:23,123 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: f39ad5d8506b1b5e2d2da3c7af7ed8cf).
+2025-08-01 21:30:36,782 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:31:20,610 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/channels/1400901162483580929/messages/1400954076950171750/reactions/%E2%9C%85/@me responded with 429. Retrying in 0.30 seconds.
+2025-08-01 21:34:16,793 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:34:16,794 - discord.client - INFO - logging in using static token
+2025-08-01 21:34:17,297 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:34:17,301 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:34:17,304 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:34:17,306 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:34:17,306 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:34:17,613 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:34:17,816 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 4d6535cd811c9e5e91e9da138f7bc1fa).
+2025-08-01 21:34:31,435 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:35:00,134 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:35:00,140 - discord.client - INFO - logging in using static token
+2025-08-01 21:35:00,853 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:35:00,857 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:35:00,861 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:35:00,862 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:35:00,862 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:35:01,056 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:35:01,282 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 496b8fbee8f8ca25b5300e207ab79aec).
+2025-08-01 21:35:14,912 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:38:46,894 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:38:46,895 - discord.client - INFO - logging in using static token
+2025-08-01 21:38:47,507 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:38:47,519 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:38:47,525 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:38:47,527 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:38:47,531 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:38:47,755 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:38:47,948 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: e589a0a91fe4ed369bc0e22003458ef7).
+2025-08-01 21:39:01,539 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:39:54,633 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/channels/1400901159669075999/messages/1400956232726216706/reactions/%E2%9C%85/@me responded with 429. Retrying in 0.30 seconds.
+2025-08-01 21:41:36,889 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:41:36,889 - discord.client - INFO - logging in using static token
+2025-08-01 21:41:37,365 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:41:37,375 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:41:37,378 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:41:37,380 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:41:37,381 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:41:37,608 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:41:37,786 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 77d2574a27bbabc21e533dcbb4811578).
+2025-08-01 21:41:51,419 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:54:45,706 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:54:45,710 - discord.client - INFO - logging in using static token
+2025-08-01 21:54:46,233 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:54:46,255 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:54:46,260 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:54:46,264 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:54:46,267 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:54:46,489 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:54:46,742 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 8affb19b2509c4ef93d64be55b7dbe48).
+2025-08-01 21:55:00,375 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 21:55:41,029 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 21:55:41,031 - discord.client - INFO - logging in using static token
+2025-08-01 21:55:41,354 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 21:55:41,366 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 21:55:41,370 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 21:55:41,373 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 21:55:41,376 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 21:55:41,649 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 21:55:41,879 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 1f4fc4115e3aa23d53cf3e173f496bae).
+2025-08-01 21:55:55,489 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:01:51,084 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:01:51,084 - discord.client - INFO - logging in using static token
+2025-08-01 22:01:51,442 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:01:51,453 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:01:51,454 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:01:51,455 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:01:51,455 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:01:51,851 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 22:01:52,230 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 565b910e06067fe577add2604fa24e9e).
+2025-08-01 22:02:05,823 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:11:35,643 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:11:35,644 - discord.client - INFO - logging in using static token
+2025-08-01 22:11:36,173 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:11:36,184 - root - ERROR - فشل تحميل cogs.application: Extension 'cogs.application' raised an error: SyntaxError: f-string: expecting '}' (application_views.py, line 858)
+2025-08-01 22:11:36,185 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:11:36,193 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:11:36,194 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:11:36,445 - root - INFO - تم مزامنة 7 أمر
+2025-08-01 22:11:36,836 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: aab3cd9b6cc42a35cc4a3fb7e3258cf8).
+2025-08-01 22:11:50,431 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:15:16,255 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:15:16,256 - discord.client - INFO - logging in using static token
+2025-08-01 22:15:16,640 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:15:16,654 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:15:16,656 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:15:16,660 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:15:16,663 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:15:16,980 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 22:15:17,405 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: e01f169181a5171300d1fb8c400f31e9).
+2025-08-01 22:15:31,004 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:19:46,462 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:19:46,463 - discord.client - INFO - logging in using static token
+2025-08-01 22:19:47,049 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:19:47,070 - root - ERROR - فشل تحميل cogs.application: Extension 'cogs.application' raised an error: SyntaxError: f-string: expecting '}' (application_views.py, line 808)
+2025-08-01 22:19:47,083 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:19:47,086 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:19:47,091 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:19:47,383 - root - INFO - تم مزامنة 7 أمر
+2025-08-01 22:19:47,590 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 95caf6ad006f3a7fccff4679d17a575c).
+2025-08-01 22:20:01,230 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:20:18,048 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:20:18,048 - discord.client - INFO - logging in using static token
+2025-08-01 22:20:18,545 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:20:18,557 - root - ERROR - فشل تحميل cogs.application: Extension 'cogs.application' raised an error: SyntaxError: f-string: expecting '}' (application_views.py, line 863)
+2025-08-01 22:20:18,559 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:20:18,561 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:20:18,562 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:20:18,786 - root - INFO - تم مزامنة 7 أمر
+2025-08-01 22:20:19,028 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 94e395bc6b46e69e0bffd3f8898abb3e).
+2025-08-01 22:20:32,623 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:20:55,774 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:20:55,775 - discord.client - INFO - logging in using static token
+2025-08-01 22:20:56,198 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:20:56,212 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:20:56,213 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:20:56,214 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:20:56,215 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:20:56,440 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 22:20:56,817 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: f83dc69a26a16904e56d899f2a03fc9e).
+2025-08-01 22:21:10,403 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:25:44,881 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:25:44,883 - discord.client - INFO - logging in using static token
+2025-08-01 22:25:45,386 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:25:45,395 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:25:45,395 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:25:45,396 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:25:45,397 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:25:45,680 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 22:25:46,168 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2c6991322d4c49d814b59d20bace572a).
+2025-08-01 22:25:59,828 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:34:00,834 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:34:00,835 - discord.client - INFO - logging in using static token
+2025-08-01 22:34:01,323 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:34:01,331 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:34:01,332 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:34:01,333 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:34:01,333 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:34:01,651 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 22:34:01,828 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 169e662082282f451b7bf7409a9c5d4e).
+2025-08-01 22:34:15,437 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:37:32,804 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:37:32,804 - discord.client - INFO - logging in using static token
+2025-08-01 22:37:33,335 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:37:33,356 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:37:33,366 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:37:33,370 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:37:33,373 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:37:35,010 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 22:37:35,205 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: c3b07e4ebb33f1a11f5a986099f94ec8).
+2025-08-01 22:37:48,839 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:42:36,430 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:42:36,433 - discord.client - INFO - logging in using static token
+2025-08-01 22:42:36,940 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:42:36,949 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:42:36,952 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:42:36,954 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:42:36,957 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:42:37,291 - root - INFO - تم مزامنة 10 أمر
+2025-08-01 22:42:37,493 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ddbfb88cf33ac63d9c6847f82d1b3482).
+2025-08-01 22:42:51,084 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:45:53,314 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:45:53,315 - discord.client - INFO - logging in using static token
+2025-08-01 22:45:53,928 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:45:53,934 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:45:53,934 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:45:53,936 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:45:53,946 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:45:54,212 - root - INFO - تم مزامنة 14 أمر
+2025-08-01 22:45:54,693 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 693398146a53508c6e9474841670dbd3).
+2025-08-01 22:46:08,300 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:50:10,093 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:50:10,093 - discord.client - INFO - logging in using static token
+2025-08-01 22:50:10,608 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:50:10,614 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:50:10,615 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:50:10,616 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:50:10,626 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:50:10,842 - root - INFO - تم مزامنة 15 أمر
+2025-08-01 22:50:11,039 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 4028794afdd450aff9ccaf02de246961).
+2025-08-01 22:50:24,641 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:51:05,647 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:51:05,647 - discord.client - INFO - logging in using static token
+2025-08-01 22:51:06,799 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:51:06,804 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:51:06,805 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:51:06,807 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:51:06,808 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:51:06,993 - root - INFO - تم مزامنة 15 أمر
+2025-08-01 22:51:07,196 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: c11547d56c7bf26f6df92ffa08d7e7fa).
+2025-08-01 22:51:20,819 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:53:17,543 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:53:17,544 - discord.client - INFO - logging in using static token
+2025-08-01 22:53:18,047 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:53:18,052 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:53:18,052 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:53:18,054 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:53:18,067 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:53:18,357 - root - INFO - تم مزامنة 16 أمر
+2025-08-01 22:53:18,579 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 443faf28530c318f7e42b8ac67566c5a).
+2025-08-01 22:53:32,184 - root - INFO - ! LORD#6099 متصل ومستعد!
+2025-08-01 22:57:44,669 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-01 22:57:44,669 - discord.client - INFO - logging in using static token
+2025-08-01 22:57:45,181 - root - INFO - تم إعداد قاعدة البيانات بنجاح
+2025-08-01 22:57:45,185 - root - INFO - تم تحميل cogs.application بنجاح
+2025-08-01 22:57:45,186 - root - INFO - تم تحميل cogs.evaluation بنجاح
+2025-08-01 22:57:45,187 - root - INFO - تم تحميل cogs.points بنجاح
+2025-08-01 22:57:45,196 - root - INFO - تم تحميل cogs.tickets بنجاح
+2025-08-01 22:57:45,398 - root - INFO - تم مزامنة 17 أمر
+2025-08-01 22:57:45,599 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ad35c1af4e91656666b25e855f77b9a7).
+2025-08-01 22:57:59,184 - root - INFO - ! LORD#6099 متصل ومستعد!
